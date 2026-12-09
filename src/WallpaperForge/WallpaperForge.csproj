@@ -1,0 +1,29 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+
+    <AssemblyName>壁纸转换器</AssemblyName>
+    <RootNamespace>WallpaperForge</RootNamespace>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+
+    <Product>壁纸转换器</Product>
+    <AssemblyTitle>Wallpaper Forge · 壁纸转换器</AssemblyTitle>
+    <Description>把 Wallpaper Engine 的 .mpkg / .pkg 壁纸包转换成 MP4 视频、MP3 音频或 GIF 动图</Description>
+    <Company>Wallpaper Forge</Company>
+    <Version>1.2.0</Version>
+    <FileVersion>1.2.0.0</FileVersion>
+    <Copyright>Copyright © 2026</Copyright>
+
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <DebugType>none</DebugType>
+    <ErrorReport>none</ErrorReport>
+  </PropertyGroup>
+
+</Project>
